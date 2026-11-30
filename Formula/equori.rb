@@ -2,27 +2,27 @@
 class Equori < Formula
   desc "Self-hosted personal finance manager"
   homepage "https://github.com/andrelopes-code/equori"
-  version "0.1.6"
+  version "0.1.7-rc.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/andrelopes-code/equori/releases/download/v0.1.6/equori_0.1.6_darwin_arm64.tar.gz"
-      sha256 "d0d1abc8c20211840f0e04765c080b0187017d6b0baf316ec7f7909dc1373763"
+      url "https://github.com/andrelopes-code/equori/releases/download/v0.1.7-rc.1/equori_0.1.7-rc.1_darwin_arm64.tar.gz"
+      sha256 "e7116d98495834a55340223118c4ba3900b27444d5b43bfa0d00ad95b1207c89"
     end
     on_intel do
-      url "https://github.com/andrelopes-code/equori/releases/download/v0.1.6/equori_0.1.6_darwin_amd64.tar.gz"
-      sha256 "50904794370278ded19c5ec7612fc42e57b605bf2622468dac5870937b5e7946"
+      url "https://github.com/andrelopes-code/equori/releases/download/v0.1.7-rc.1/equori_0.1.7-rc.1_darwin_amd64.tar.gz"
+      sha256 "eafa62f31834026f309e0b1451d42d63f9697907f9d35feeecfe21b22c8f4200"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/andrelopes-code/equori/releases/download/v0.1.6/equori_0.1.6_linux_arm64.tar.gz"
-      sha256 "9a8e8e4eb865f543a1654819a59a71c88eb1eec30a3d8a8e2d333020d33d17fc"
+      url "https://github.com/andrelopes-code/equori/releases/download/v0.1.7-rc.1/equori_0.1.7-rc.1_linux_arm64.tar.gz"
+      sha256 "aed1b75bbe7d476b016f1a02183cf9cda4b5c525c8e84f0c6a6374bb6d057bb2"
     end
     on_intel do
-      url "https://github.com/andrelopes-code/equori/releases/download/v0.1.6/equori_0.1.6_linux_amd64.tar.gz"
-      sha256 "6b34537c8f00c01c2fca0d85a896e38e286b27630f6a8b2b5212b66367300b8b"
+      url "https://github.com/andrelopes-code/equori/releases/download/v0.1.7-rc.1/equori_0.1.7-rc.1_linux_amd64.tar.gz"
+      sha256 "ff9cd2f55c98499a18399c307bf6dfcb12405f1acef505c077afdff713b448e1"
     end
   end
 
